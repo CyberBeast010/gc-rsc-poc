@@ -1,0 +1,1 @@
+document.title='GC-SEC-RSC-XSS-20261222';window.__GC_RSC_XSS__='executed';
